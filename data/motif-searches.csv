@@ -1,0 +1,3 @@
+pattern_id,comparison_unit,reference_revision,reference_scope,outcome,notes
+ULL-2026-HAT,"PDF p. 2, rounds 12–24, 18-stitch repeat",6b4f3183406563617712e04dfdfea71b070d9821,600 binary grids in patterns/min,exact_subregion,"Two exact windows in the corpus. See motif-matches.csv."
+ULL-2026-HAT,"PDF p. 2, rounds 1–41, 18-stitch repeat",6b4f3183406563617712e04dfdfea71b070d9821,600 binary grids in patterns/min,no_exact_match,"Full body repeat only. Some bands match. Multimark charts and other sources were outside the search."
