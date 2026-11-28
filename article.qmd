@@ -31,6 +31,23 @@ This study asks how motifs documented in these manuscripts appear in published t
 
 The initial corpus is a candidate inventory of *Húsfreyjan* patterns published between 1954 and 1969. Later patterns with openly viewable charts extend the comparison across publications. The manuscript designs in *Íslensk sjónabók* form the reference corpus. Where available, record the manuscript shelfmark and page alongside the corresponding digitized grid [@hideftextiles].
 
+Each manuscript has a dataset repository. The shorthand below is the prefix used in the corresponding digital chart identifiers.
+
+| Manuscript shelfmark | Shorthand | Git repository |
+|---|---|---|
+| Þjms. 1105 | `thjms1105` | [sjonabok-data-thjms1105](https://github.com/HiDefTextiles/sjonabok-data-thjms1105) |
+| Þjms. 2007-45 | `thjms2007-45` | [sjonabok-data-thjms2007-45](https://github.com/HiDefTextiles/sjonabok-data-thjms2007-45) |
+| Þjms. 1997-123 | `thjms1997-123` | [sjonabok-data-thjms1997-123](https://github.com/HiDefTextiles/sjonabok-data-thjms1997-123) |
+| Þjms. 6950 | `thjms6950` | [sjonabok-data-thjms6950](https://github.com/HiDefTextiles/sjonabok-data-thjms6950) |
+| Þjms. 2008-14 | `thjms2008-14` | [sjonabok-data-thjms2008-14](https://github.com/HiDefTextiles/sjonabok-data-thjms2008-14) |
+| Þjms. Th 116 (Skaftafellsbók) | `thjmsth_116` | [sjonabok-data-thjmsth-116](https://github.com/HiDefTextiles/sjonabok-data-thjmsth-116) |
+| Þjms. 5898 | `thjms5898` | [sjonabok-data-thjms5898](https://github.com/HiDefTextiles/sjonabok-data-thjms5898) |
+| Þjms. 1960-60 | `thjms1960-60` | [sjonabok-data-thjms1960-60](https://github.com/HiDefTextiles/sjonabok-data-thjms1960-60) |
+| Þjms. 1985-235 | `thjms1985-235` | [sjonabok-data-thjms1985-235](https://github.com/HiDefTextiles/sjonabok-data-thjms1985-235) |
+| N.453.a | `natmus453` | [sjonabok-data-natmus453](https://github.com/HiDefTextiles/sjonabok-data-natmus453) |
+
+: Dataset repositories for the ten manuscripts in *Íslensk sjónabók*. {#tbl-manuscript-datasets}
+
 Record the publication's attribution for each motif separately from the outcome of the visual comparison. For charted motifs, compare complete repeat units and document any rotation, reflection, color reversal, or structural change needed to align them. Compare the arrangement of borders and adjacent elements as well as the central figure. A common star or diamond carries less evidential weight than a distinctive sequence of features.
 
 # Preliminary cases
