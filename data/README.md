@@ -4,6 +4,8 @@
 
 [`search-log.md`](search-log.md) records where we looked, the terms used, and access or coverage limits. During collection, include relevant patterns regardless of their attribution so the later comparisons can use the same search criteria across the catalog.
 
+[`restricted-leads.csv`](restricted-leads.csv) records published attribution evidence for patterns whose charts were unavailable or restricted when checked. Use `make fetch-charts` for entries with a direct-download destination in `local_chart`. On-page charts can be viewed via their source links.
+
 - `seed_inventory` preserves the supplied Húsfreyjan leads. Check the scans and page locators before citing them as verified findings.
 - `chart_inspected` identifies charts checked in the source image or PDF. `chart_link_verified` identifies an available embedded or linked chart whose grid remains to be transcribed.
 - `publisher_lead`, `secondary_lead`, and `listing_lead` identify entries awaiting chart location or inspection.
