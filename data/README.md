@@ -2,6 +2,8 @@
 
 [`patterns.csv`](patterns.csv) records published patterns and leads. `source_url` identifies the publication or pattern. `chart_url` links to the chart or the page or PDF containing it. Chart copies belong under the Git-ignored `figures/source/` directory. Linked charts are publicly viewable where indicated. The catalog records bibliographic metadata and observations.
 
+[`search-log.md`](search-log.md) records where we looked, the terms used, and access or coverage limits. During collection, include relevant patterns regardless of their attribution so the later comparisons can use the same search criteria across the catalog.
+
 - `seed_inventory` preserves the supplied Húsfreyjan leads. Check the scans and page locators before citing them as verified findings.
 - `chart_inspected` identifies charts checked in the source image or PDF. `chart_link_verified` identifies an available embedded or linked chart whose grid remains to be transcribed.
 - `publisher_lead`, `secondary_lead`, and `listing_lead` identify entries awaiting chart location or inspection.
@@ -19,4 +21,4 @@
 
 Rounds 12–24 across the marked 18-stitch repeat match a 13 × 18 window in each of two manuscript grids with zero cell disagreements. Read the published crop from round 12 upward and chart label 21 toward label 4 to reproduce the listed reference positions. Reference offsets are one-based from the upper left of the text matrix. The two matches are instances of the same band. The full 41 × 18 body repeat had no exact match in this binary-grid pilot. The designer’s specific source page remains unresolved. Multi-mark charts were outside this first search. [Published hat PDF](https://www.ullarvikan.is/wp-content/uploads/2025/11/Ullarvikuhufa_fin_isl-4-1.pdf) · [Pinned comparison corpus](https://github.com/HiDefTextiles/Sjonabok/tree/6b4f3183406563617712e04dfdfea71b070d9821/patterns/min)
 
-For the next comparisons, start with the yoke of *Snjókorn*, the chart on p. 22 of *Drengjapeysa*, and the handback of *Rósavettlingar*. Record the exact crop and transforms for each comparison and keep the publication’s attribution independent of inferred visual similarity.
+[`motif-searches.csv`](motif-searches.csv) records the outcome for each unit actually searched, including searches that returned no exact match. Patterns or chart units with no search entry are awaiting comparison. Record the crop, corpus revision, scope, and transforms for each search. A result of `no_exact_match` leaves independent design, adaptation, and sources outside the searched corpus as possible explanations. Record evidence for a designer’s originality separately from the search outcome.
