@@ -23,11 +23,13 @@ format:
 
 # Introduction
 
-This study asks how motifs documented in Icelandic sjónabækur appear in published textile patterns, with an initial focus on knitting. It examines which publications acknowledge a manuscript or edition, how designers adapt motifs for a different technique, and what kinds of visual correspondence warrant further historical investigation.
+A *sjónabók* (plural *sjónabækur*) is an Icelandic manuscript pattern book. These books contain designs for embroidery, weaving, and other textile crafts. Many designs are drawn on grids so that individual units of the pattern can be counted and reproduced. The 2009 edition *Íslensk sjónabók* brings together ten preserved manuscript pattern books dating from the seventeenth through the nineteenth centuries [@heimilisidnadur2026; @hideftextiles].
+
+This study asks how motifs documented in these manuscripts appear in published textile patterns, with an initial focus on knitting. It examines which publications acknowledge a manuscript or edition, how designers adapt motifs for a different technique, and what kinds of visual correspondence warrant further historical investigation.
 
 # Sources and methods
 
-The initial corpus is a candidate inventory of *Húsfreyjan* patterns published between 1954 and 1969. Later patterns with openly viewable charts extend the comparison across publications. *Íslensk sjónabók*, the 2009 edition of ten manuscript pattern books, provides the reference corpus [@heimilisidnadur2026]. Where available, record the manuscript shelfmark and page alongside the corresponding digitized grid [@hideftextiles].
+The initial corpus is a candidate inventory of *Húsfreyjan* patterns published between 1954 and 1969. Later patterns with openly viewable charts extend the comparison across publications. The manuscript designs in *Íslensk sjónabók* form the reference corpus. Where available, record the manuscript shelfmark and page alongside the corresponding digitized grid [@hideftextiles].
 
 Record the publication's attribution for each motif separately from the outcome of the visual comparison. For charted motifs, compare complete repeat units and document any rotation, reflection, color reversal, or structural change needed to align them. Compare the arrangement of borders and adjacent elements as well as the central figure. A common star or diamond carries less evidential weight than a distinctive sequence of features.
 
