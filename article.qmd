@@ -1,0 +1,47 @@
+---
+title: "Sjónabók motifs in published Icelandic textile patterns"
+subtitle: "Working draft"
+categories:
+  - Textile history
+  - Icelandic pattern books
+author:
+  - name: Helga Ingimundardóttir
+    orcid: 0000-0002-2780-3546
+    affiliation: Iðnaðarverkfræði-, vélaverkfræði- og tölvunarfræðideild, Háskóli Íslands
+lang: en
+bibliography: article.bib
+csl: apa.csl
+link-citations: true
+format:
+  haskoli-islands-html:
+    css: styles/article.css
+    include-after-body: styles/article-meta.html
+    include-in-header:
+      - text: |
+          <link rel="icon" type="image/svg+xml" href="img/hi/favicon.svg">
+---
+
+# Introduction
+
+This study asks how motifs documented in Icelandic sjónabækur appear in published textile patterns, with an initial focus on knitting. It examines which publications acknowledge a manuscript or edition, how designers adapt motifs for a different technique, and what kinds of visual correspondence warrant further historical investigation.
+
+# Sources and methods
+
+The initial corpus is a candidate inventory of *Húsfreyjan* patterns published between 1954 and 1969. Later patterns with openly viewable charts extend the comparison across publications. *Íslensk sjónabók*, the 2009 edition of ten manuscript pattern books, provides the reference corpus [@heimilisidnadur2026]. Where available, record the manuscript shelfmark and page alongside the corresponding digitized grid [@hideftextiles].
+
+Record the publication's attribution for each motif separately from the outcome of the visual comparison. For charted motifs, compare complete repeat units and document any rotation, reflection, color reversal, or structural change needed to align them. Compare the arrangement of borders and adjacent elements as well as the central figure. A common star or diamond carries less evidential weight than a distinctive sequence of features.
+
+# Preliminary cases
+
+*Bekkur og flatarmunstur úr sjónabókum* is a case for checking how manuscript borders were adapted into all-over designs [@husfreyjan1966]. The 2026 *Ullarvikuhúfa* directly credits a sjónabók dated to around 1860 and supplies a knitting chart. The specific manuscript and page remain to be identified [@thoroddsen2026].
+
+The 1965 *Drengjapeysa* is a candidate for chart comparison. Its printed attribution and any correspondence to a manuscript motif remain to be verified [@husfreyjan1965].
+
+# Discussion
+
+A close correspondence can support a claim that a motif occurs in both sources. Establishing transmission calls for further evidence about chronology and possible routes, including earlier printed charts, surviving textiles, and shared workshop or regional traditions.
+
+# References {.unnumbered}
+
+::: {#refs}
+:::
