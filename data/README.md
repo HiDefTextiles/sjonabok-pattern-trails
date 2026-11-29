@@ -6,6 +6,8 @@
 
 [`restricted-leads.csv`](restricted-leads.csv) records published attribution evidence for patterns whose charts were unavailable or restricted when checked. Use `make fetch-charts` for entries with a direct-download destination in `local_chart`. On-page charts can be viewed via their source links.
 
+[`icelandic-reuse.csv`](icelandic-reuse.csv) records evidence about individual motifs, kits, finished objects, and published collections. `catalog_pattern_id` links to an existing pattern record when applicable. Count linked entries once in pattern totals. `verification` indicates whether we checked the public description or are preserving a supplied lead. `access_status` describes chart or photo access independently of attribution. A populated shelfmark, folio, or book page records the reported source or a provenance-based identification. Stitch-level comparison has a separate record.
+
 - `seed_inventory` preserves the supplied Húsfreyjan leads. Check the scans and page locators before citing them as verified findings.
 - `chart_inspected` identifies charts checked in the source image or PDF. `chart_link_verified` identifies an available embedded or linked chart whose grid remains to be transcribed.
 - `publisher_lead`, `secondary_lead`, and `listing_lead` identify entries awaiting chart location or inspection.
